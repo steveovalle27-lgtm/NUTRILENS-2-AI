@@ -1,0 +1,8 @@
+{
+  "name": "NutriLens AI",
+  "description": "Tu nutricionista personal potenciado por IA. Analiza comidas, genera planes y recibe consejos personalizados.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
